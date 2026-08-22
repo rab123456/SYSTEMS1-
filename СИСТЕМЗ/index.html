@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СИСТЕМЗ - Ремонт та обслуговування комп'ютерів у Луцьку</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-wrapper">
+                <img src="photo_5210797281953653616_x.jpg" alt="Логотип СИСТЕМЗ" class="logo-img">
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <div class="container">
+            <ul>
+                <li><a href="#" class="active">Головна</a></li>
+                <li><a href="#services">Послуги</a></li>
+                <li><a href="#price">Прайс</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+                <li><a href="#location">Локація</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container main-layout">
+        
+        <section class="content-area">
+            <div class="slider-banner fade-in">
+                <h2>Професійний сервіс та продаж комп'ютерної техніки</h2>
+                <p>Від діагностики до модернізації. Гарантія на всі роботи та пристрої.</p>
+            </div>
+
+            <section id="services" class="services-section">
+                <h2>Наші ключові послуги</h2>
+                <div class="services-grid">
+                    <div class="service-card fade-up">
+                        <h3>💻 Ремонт ПК та ноутбуків</h3>
+                        <p>Відновлення після залиття, заміна мікросхем, ремонт материнських плат.</p>
+                    </div>
+                    <div class="service-card fade-up delay-1">
+                        <h3>🧹 Чистка та профілактика</h3>
+                        <p>Чистка від пилу, заміна термопасти (arctic silver), зниження шуму.</p>
+                    </div>
+                    <div class="service-card fade-up delay-2">
+                        <h3>⚙️ Модернізація (Upgrade)</h3>
+                        <p>Встановлення SSD, збільшення RAM, підбір продуктивних процесорів.</p>
+                    </div>
+                    <div class="service-card fade-up delay-3">
+                        <h3>💾 Програмне забезпечення</h3>
+                        <p>Встановлення Windows, драйверів, антивірусів, налаштування ПЗ.</p>
+                    </div>
+                    <div class="service-card fade-up delay-4">
+                        <h3>🛒 Продаж б/в та нових ноутбуків</h3>
+                        <p>Перевірена техніка з гарантією. Ноутбуки з Європи під різні задачі.</p>
+                    </div>
+                    <div class="service-card fade-up delay-5">
+                        <h3>🔌 Комплектуючі та периферія</h3>
+                        <p>Великий вибір відеокарт, блоків живлення, кабелів, мишей та клавіатур.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="price" class="price-section">
+                <h2>Орієнтовний прайс</h2>
+                <table class="price-table">
+                    <thead><tr><th>Послуга</th><th>Ціна від</th></tr></thead>
+                    <tbody>
+                        <tr><td>Комплексна діагностика</td><td>200 грн</td></tr>
+                        <tr><td>Чистка + заміна термопасти (ПК)</td><td>450 грн</td></tr>
+                        <tr><td>Встановлення ОС (Windows 10/11)</td><td>500 грн</td></tr>
+                        <tr><td>Ремонт материнської плати</td><td>800 грн</td></tr>
+                        <tr><td>Заміна матриці ноутбука</td><td>1500 грн (з деталями)</td></tr>
+                        <tr><td>Встановлення SSD замість HDD (без перенесення даних)</td><td>300 грн</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="gallery" class="gallery-section">
+                <h2>Наш робочий простір</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="67b74238b8aec.jpg" alt="Фото майстерні"></div>
+                    <div class="gallery-item"><img src="images.jpg" alt="Фото обладнання"></div>
+                    <div class="gallery-item"><img src="images (2).jpg" alt="Процес ремонту"></div>
+                    <div class="gallery-item"><img src="images (1).jpg" alt="Робоче місце"></div>
+                </div>
+            </section>
+
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget contacts-widget" id="contacts">
+                <h3>Контакти</h3>
+                <p><strong>Адреса:</strong><br>м. Луцьк, вул. Кривий Вал, 24а</p>
+                <p><strong>Телефони:</strong><br>
+                    +380 (97) 543-26-33<br>
+                    +380 (95) 660-56-18
+                </p>
+                <p><strong>Email:</strong><br>systems.lutsk@gmail.com</p>
+                <p><strong>Графік роботи:</strong><br>Пн-Пт: 09:00 - 18:00<br>Сб: 10:00 - 15:00</p>
+                
+                <button class="btn-write open-modal">Написати нам</button>
+            </div>
+
+            <!-- Блок карти з позначкою у Луцьку (вул. Кривий Вал, 24а) -->
+            <div class="widget map-widget" id="location">
+                <h3>наша локація</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d263.39411952077404!2d25.321456372528733!3d50.745187835438514!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x472599eeb2013bcf%3A0x6ace381105baafc7!2z0KHQuNGB0YLQtdC80Lc!5e1!3m2!1suk!2sua!4v1787418899927!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 СИСТЕМЗ - Сервісний центр та магазин комп'ютерної техніки. Всі права захищені.</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Зв'яжіться з нами</h3>
+            <p>Залиште ваш номер телефону, і ми передзвонимо вам найближчим часом.</p>
+            <input type="text" placeholder="Ваше ім'я">
+            <input type="tel" placeholder="Ваш номер телефону (напр. 097...)">
+            <button class="btn-send">Надіслати</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
